@@ -1,183 +1,130 @@
+<!-- T
+
+yping / Stylish Header -->
+<h1 align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Lobster&size=45&duration=4000&pause=1000&color=87CEFA&center=true&vCenter=true&width=900&lines=Hi%2C+I’m+Shankar+Gouda+👋" alt="Typing SVG" />
+</h1>
+
+
+
+<!-- Male + Computer GIF -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/shankar-gouda12/shankar-gouda12/main/assets/banner.svg" alt="Shankar Gouda banner" width="100%"/>
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="500" />
+</p>
+
+---
+
+## 👨‍💻 About Me  
+
+🎓 Currently pursuing **MCA** (Master of Computer Applications) and completed **B.Sc. in Computer Science**.  
+🚀 Aspiring **AI/ML Engineer, Data Scientist, and Full-Stack Web Developer**.  
+💡 Passionate about **Data Structures, Algorithms, and Problem Solving**.  
+📊 Actively practicing coding challenges on **LeetCode**.  
+🌱 Learning and exploring **cutting-edge technologies in AI, ML, and Web Development**.  
+🎯 Goal: To build **scalable intelligent systems** and contribute to impactful projects in the tech industry.  
+
+---
+
+## 🛠️ Tech Skills  
+
+### 💻 Programming Languages  
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=style=flat&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/-Java-007396?style=flat&logo=java&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![C](https://img.shields.io/badge/-C-A8B9CC?style=flat&logo=c&logoColor=black)
+
+
+---
+
+### 🗄️ Databases & Tools  
+![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![SQLite](https://img.shields.io/badge/-SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white)
+
+---
+
+### 🌐 Web Development  
+![HTML](https://img.shields.io/badge/-HTML-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/-CSS-1572B6?style=flat&logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/-Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white)
+![React](https://img.shields.io/badge/-React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/-Express.js-000000?style=flat&logo=express&logoColor=white)
+![Django](https://img.shields.io/badge/-Django-092E20?style=flat&logo=django&logoColor=white)
+![Flask](https://img.shields.io/badge/-Flask-000000?style=flat&logo=flask&logoColor=white)
+
+---
+
+### 📊 Data & Analytics  
+![Excel](https://img.shields.io/badge/-Excel-217346?style=flat&logo=microsoft-excel&logoColor=white)
+![Power BI](https://img.shields.io/badge/-PowerBI-F2C811?style=flat&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/-Tableau-E97627?style=flat&logo=tableau&logoColor=white)
+![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/-Matplotlib-11557c?style=flat&logo=python&logoColor=white)
+![Seaborn](https://img.shields.io/badge/-Seaborn-4C9A2A?style=flat&logo=python&logoColor=white)
+
+---
+
+### 🤖 AI / Machine Learning  
+![Scikit-Learn](https://img.shields.io/badge/-Scikit--Learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![Keras](https://img.shields.io/badge/-Keras-D00000?style=flat&logo=keras&logoColor=white)
+![OpenCV](https://img.shields.io/badge/-OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
+![NLTK](https://img.shields.io/badge/-NLTK-85C1E9?style=flat&logo=python&logoColor=black)
+
+---
+
+### ⚙️ IDEs & Others  
+![VS Code](https://img.shields.io/badge/-VS%20Code-0078d7?style=flat&logo=visual-studio-code&logoColor=white)
+![Jupyter Notebook](https://img.shields.io/badge/-Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
+![PyCharm](https://img.shields.io/badge/-PyCharm-21D789?style=flat&logo=pycharm&logoColor=black)
+![Eclipse](https://img.shields.io/badge/-Eclipse-2C2255?style=flat&logo=eclipse&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/-IntelliJ%20IDEA-000000?style=flat&logo=intellij-idea&logoColor=white)
+
+
+---
+
+
+## 📊 GitHub Stats  
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=shankar-gouda12&show_icons=true&theme=radical" alt="GitHub Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shankar-gouda12&theme=radical" alt="GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shankar-gouda12&layout=compact&theme=radical" alt="Top Languages" />
+  <p align="center">
+  <img src="https://leetcard.jacoblin.cool/shankar_gouda?ext=contest&theme=dark" alt="LeetCode Stats" />
+</p>
+</p>
+<p align="center">
+  <a href="https://www.hackerrank.com/profile/oxyshankar">
+    <img src="https://img.shields.io/badge/View%20My%20HackerRank%20Dashboard-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" />
+  </a>
+</p>
+
+
+---
+
+## 🌐 Connect with Me  
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/shankar-gouda-672505366/">
+    <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:oxyshankar@gmail.com">
+    <img src="https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://leetcode.com/u/shankar_gouda/">
+    <img src="https://img.shields.io/badge/-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" />
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00F5FF&center=true&vCenter=true&width=700&lines=while(alive)+%7B+learn()%3B+code()%3B+repeat()%3B+%7D;Turning+coffee+into+algorithms+%E2%98%95;Solving+problems+one+LeetCode+at+a+time+%F0%9F%A7%A9;Building+real+projects+one+commit+at+a+time+%F0%9F%9B%A0%EF%B8%8F;Open+to+collaborate+on+projects+%F0%9F%A4%9D" alt="Typing SVG"/>
+  <img src="https://komarev.com/ghpvc/?username=shankar-gouda12&color=blue" alt="Profile Views" />
 </p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/shankar-gouda12/shankar-gouda12/main/assets/portrait.svg" alt="Shankar Gouda animated portrait" width="420"/>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=shankar-gouda12&label=VISITORS&color=8a5cff&style=for-the-badge" alt="views"/>
-  <img src="https://img.shields.io/github/followers/shankar-gouda12?label=FOLLOWERS&style=for-the-badge&color=ff2bd6&logo=github" alt="followers"/>
-  <img src="https://img.shields.io/github/stars/shankar-gouda12?label=STARS&style=for-the-badge&color=00f5ff&logo=github&labelColor=0a0d1a" alt="stars"/>
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/shankar-gouda12/shankar-gouda12/main/assets/terminal.svg" alt="terminal" width="720"/>
-</p>
-
-<br/>
-
-## 🧬 &nbsp;Player Card
-
-<div align="center">
-
-| 🎮 **Class** | 🧙 **MCA Student · Problem Solver · Web Developer** |
-|:--|:--|
-| 🎓 **Education** | MCA (pursuing) · B.Sc Computer Science (done) |
-| ⚔️ **Main Quest** | Mastering Data Structures & Algorithms |
-| 🏹 **Daily Grind** | LeetCode · HackerRank |
-| 🔭 **Exploring** | Data Analytics · Machine Learning basics · Modern Web |
-| 🏆 **Final Boss** | Build scalable software and contribute to impactful projects |
-| ⚡ **Superpower** | Turning confusing problems into clean solutions |
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=90&section=header"/>
-
-## 🧠 &nbsp;Tech Arsenal
-
-<div align="center">
-
-**💻 Languages**
-
-<img src="https://skillicons.dev/icons?i=python,java,js,c,cpp,html,css&theme=dark"/>
-
-**🌐 Web**
-
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,django,flask,bootstrap,tailwind&theme=dark"/>
-
-**📊 Data & ML Libraries**
-
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv,numpy,pandas&theme=dark"/>
-
-**🗄️ Data & DevOps**
-
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite,postgres,git,github,docker,linux&theme=dark"/>
-
-**🛠️ Tools**
-
-<img src="https://skillicons.dev/icons?i=vscode,pycharm,idea,eclipse,jupyter,powerbi,tableau&theme=dark"/>
-
-<br/>
-
-<img src="https://img.shields.io/badge/-Matplotlib-11557c?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/-Seaborn-4C9A2A?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/-NLTK-85C1E9?style=for-the-badge&logo=python&logoColor=black"/>
-<img src="https://img.shields.io/badge/-Keras-D00000?style=for-the-badge&logo=keras&logoColor=white"/>
-<img src="https://img.shields.io/badge/-Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white"/>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=20,11,6&height=90&section=header&reversal=true"/>
-
-## 🧩 &nbsp;LeetCode Command Center
-
-<div align="center">
-
-<a href="https://leetcode.com/u/shankar_gouda/">
-<img src="https://leetcard.jacoblin.cool/shankar_gouda?theme=dark&font=Orbitron&ext=heatmap&border=0&radius=20" alt="LeetCode full stats + heatmap" width="95%"/>
-</a>
-
-<br/><br/>
-
-<a href="https://leetcode.com/u/shankar_gouda/">
-<img src="https://leetcard.jacoblin.cool/shankar_gouda?theme=dark&font=Orbitron&ext=contest&border=0&radius=20" alt="LeetCode contest stats" width="48%"/>
-</a>
-<a href="https://leetcode.com/u/shankar_gouda/">
-<img src="https://leetcode-stats-six.vercel.app/api?username=shankar_gouda&theme=dark" alt="LeetCode solved" width="48%"/>
-</a>
-
-<br/><br/>
-
-<a href="https://www.hackerrank.com/profile/oxyshankar">
-<img src="https://img.shields.io/badge/HACKERRANK-ENTER%20THE%20ARENA-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white&labelColor=0a0d1a"/>
-</a>
-<a href="https://leetcode.com/u/shankar_gouda/">
-<img src="https://img.shields.io/badge/LEETCODE-CHALLENGE%20ME-FFA116?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0a0d1a"/>
-</a>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,6,24&height=90&section=header"/>
-
-## 📊 &nbsp;GitHub Battle Stats
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=shankar-gouda12&show_icons=true&theme=radical&hide_border=true&border_radius=20&count_private=true"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shankar-gouda12&layout=compact&theme=radical&hide_border=true&border_radius=20"/>
-
-<img src="https://streak-stats.demolab.com?user=shankar-gouda12&theme=radical&hide_border=true&border_radius=20" width="80%"/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=shankar-gouda12&theme=onedark&no-frame=true&no-bg=true&margin-w=12&row=1&column=7"/>
-
-</div>
-
-### 📈 &nbsp;Contribution Pulse
-
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shankar-gouda12&theme=react-dark&bg_color=0a0d1a&color=00f5ff&line=ff2bd6&point=ffffff&area=true&area_color=8a5cff&hide_border=true" width="100%"/>
-</div>
-
-## 🐍 &nbsp;Contribution Snake
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shankar-gouda12/shankar-gouda12/output/github-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shankar-gouda12/shankar-gouda12/output/github-snake.svg"/>
-  <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/shankar-gouda12/shankar-gouda12/output/github-snake-dark.svg"/>
-</picture>
-</div>
-
-## 🚀 &nbsp;Mission Roadmap
-
-```mermaid
-timeline
-    title Shankar's Evolution
-    B.Sc Computer Science : Foundations of CS
-                          : First love for code
-    MCA                   : Advanced programming
-                          : DSA + Problem solving
-    Now                   : LeetCode grind
-                          : Full-Stack + Data projects
-    Next                  : Internships and real-world projects
-                          : Scalable software
-```
-
-<div align="center">
-
-| 🧱 Foundation | 🔥 In Progress | 🌌 Unlocking Next |
-|:-:|:-:|:-:|
-| Python · Java · C | DSA · LeetCode | Advanced Projects |
-| SQL · Web Basics | Data Viz · Web Apps | System Design |
-| Git · Linux | React · Django · Flask | Deployment & Cloud |
-
-</div>
-
-## 💬 &nbsp;Fun Dev Quote
-
-<div align="center">
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" width="80%"/>
-</div>
-
-## 🌐 &nbsp;Let's Connect
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/shankar-gouda-672505366/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:oxyshankar@gmail.com"><img src="https://img.shields.io/badge/Gmail-Say%20Hi-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://leetcode.com/u/shankar_gouda/"><img src="https://img.shields.io/badge/LeetCode-Duel%20Me-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/></a>
-<a href="https://www.hackerrank.com/profile/oxyshankar"><img src="https://img.shields.io/badge/HackerRank-Profile-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"/></a>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2500&pause=600&color=8A5CFF&center=true&vCenter=true&width=600&lines=Thanks+for+stopping+by+%E2%9C%A8;Star+a+repo+%E2%AD%90+if+you+liked+the+vibe;Let's+build+something+insane+together+%F0%9F%9A%80"/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,6,24&height=140&section=footer&text=Keep%20Coding.%20Keep%20Growing.&fontSize=26&fontColor=ffffff&animation=twinkling&fontAlignY=65"/>
-
-</div>
