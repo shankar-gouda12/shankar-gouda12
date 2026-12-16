@@ -1,22 +1,24 @@
-<div align="center">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/shankar-gouda12/shankar-gouda12/main/assets/banner.svg" alt="Shankar Gouda banner" width="100%"/>
+</p>
 
-<img src="./assets/banner.svg" alt="Shankar Gouda banner" width="100%"/>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00F5FF&center=true&vCenter=true&width=700&lines=while(alive)+%7B+learn()%3B+code()%3B+repeat()%3B+%7D;Turning+coffee+into+algorithms+%E2%98%95;Solving+problems+one+LeetCode+at+a+time+%F0%9F%A7%A9;Building+real+projects+one+commit+at+a+time+%F0%9F%9B%A0%EF%B8%8F;Open+to+collaborate+on+projects+%F0%9F%A4%9D" alt="Typing SVG"/>
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00F5FF&center=true&vCenter=true&width=700&lines=while(alive)+%7B+learn()%3B+code()%3B+repeat()%3B+%7D;Turning+coffee+into+algorithms+%E2%98%95;Solving+problems+one+LeetCode+at+a+time+%F0%9F%A7%A9;Building+real+projects+one+commit+at+a+time+%F0%9F%9B%A0%EF%B8%8F;Open+to+collaborate+on+projects+%F0%9F%A4%9D" alt="Typing SVG"/>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/shankar-gouda12/shankar-gouda12/main/assets/portrait.svg" alt="Shankar Gouda animated portrait" width="420"/>
+</p>
 
-<img src="./assets/portrait.svg" alt="Shankar Gouda animated portrait" width="420"/>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=shankar-gouda12&label=VISITORS&color=8a5cff&style=for-the-badge" alt="views"/>
+  <img src="https://img.shields.io/github/followers/shankar-gouda12?label=FOLLOWERS&style=for-the-badge&color=ff2bd6&logo=github" alt="followers"/>
+  <img src="https://img.shields.io/github/stars/shankar-gouda12?label=STARS&style=for-the-badge&color=00f5ff&logo=github&labelColor=0a0d1a" alt="stars"/>
+</p>
 
-<img src="https://komarev.com/ghpvc/?username=shankar-gouda12&label=VISITORS&color=8a5cff&style=for-the-badge" alt="views"/>
-<img src="https://img.shields.io/github/followers/shankar-gouda12?label=FOLLOWERS&style=for-the-badge&color=ff2bd6&logo=github"/>
-<img src="https://img.shields.io/github/stars/shankar-gouda12?label=STARS&style=for-the-badge&color=00f5ff&logo=github&labelColor=0a0d1a"/>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=3&section=header"/>
-
-<div align="center">
-<img src="./assets/terminal.svg" alt="terminal" width="720"/>
-</div>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/shankar-gouda12/shankar-gouda12/main/assets/terminal.svg" alt="terminal" width="720"/>
+</p>
 
 <br/>
 
